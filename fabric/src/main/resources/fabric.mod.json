@@ -23,7 +23,8 @@
     "crystal_clear.mixins.json"
   ],
   "depends": {
-    "fabricloader": ">=0.16.9",
-    "minecraft": ">=1.20.1"
+    "fabricloader": ">=0.17.2",
+    "minecraft": ">=1.20.1",
+    "create": ">=6.0.8.1 <6.1.0"
   }
 }
